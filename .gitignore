@@ -1,0 +1,15 @@
+# leftover scratch clones
+tmm/
+tmm-site/
+tmm-scripts/mingit/
+
+# runtime member database (contains member emails) - keep local, back it up separately
+tmm-local/members.json
+
+# assets are downloaded on first run
+tmm-local/assets/
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
